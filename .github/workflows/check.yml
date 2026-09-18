@@ -4,4 +4,4 @@ jobs:
   ds:
     runs-on: ubuntu-latest
     steps:
-      - run: echo ok
+      - run: exit 1
