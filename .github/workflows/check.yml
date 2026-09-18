@@ -1,0 +1,7 @@
+name: ds
+on: [pull_request]
+jobs:
+  ds:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
